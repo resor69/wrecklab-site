@@ -253,6 +253,21 @@
   .wl-entry:first-child { border-left-color: #FFB703; }
   .wl-entry h3 { font-size: 18px; font-weight: 800; color: #FFFFFF; }
   .wl-entry ul { margin-left: 18px; display: flex; flex-direction: column; gap: 5px; font-size: 13.5px; color: #CBD5E1; }
+  .wl-entry-photos {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 6px;
+  }
+  .wl-entry-photo {
+    position: relative; border-radius: 10px; overflow: hidden;
+    border: 1px solid rgba(103, 232, 249, 0.22); background: #080D18;
+  }
+  .wl-entry-photo.is-wide { grid-column: 1 / -1; }
+  .wl-entry-photo img { width: 100%; height: auto; display: block; object-fit: cover; }
+  .wl-entry-photo span {
+    display: block; padding: 7px 10px; font-family: Consolas, ui-monospace, monospace;
+    font-size: 11px; color: #CBD5E1; background: rgba(8, 13, 24, 0.95);
+    border-top: 1px solid rgba(148, 163, 184, 0.12);
+  }
+  @media (max-width: 600px) { .wl-entry-photos { grid-template-columns: 1fr; } }
 
   .wl-socials { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 10px; }
   .wl-social {
@@ -458,7 +473,8 @@
             </div>
             <h3>M163 20mm Mayhem & Heavy Fleet Overhaul</h3>
             <p>Our biggest update yet is almost ready to drop. We're bringing a brand-new rapid-fire 20mm beast to downtown alongside major upgrades to vehicle visuals and targeting.</p>
-            <ul><li><strong>M163 20mm Mayhem:</strong> shred multi-story buildings with insane Vulcan rotary cannon fire rate</li><li><strong>Vehicle Models Upgrade:</strong> sharper, upgraded military & demolition models across the fleet</li><li><strong>Vehicle Targeting System:</strong> cleaner aim, lock-on feel & precision targeting for cannons and missiles</li><li><strong>Destruction &amp; Combo Polish:</strong> smoother chaos physics and snappier feedback when chaining massive combos</li></ul>
+            <ul><li><strong>M163 Vulcan 20mm Mayhem:</strong> shred multi-story buildings with insane rotary cannon fire rate</li><li><strong>Vehicle Models Upgrade:</strong> sharper, overhauled models across the fleet — M1A2 Abrams, Bradley 25mm, Night Apache 30mm &amp; D-500 Bulldozer</li><li><strong>Vehicle Targeting System:</strong> cleaner aim, lock-on feel &amp; precision targeting for cannons and missiles</li><li><strong>Destruction &amp; Combo Polish:</strong> smoother chaos physics and snappier feedback when chaining massive combos</li></ul>
+            <div class="wl-entry-photos"><figure class="wl-entry-photo is-wide"><img src="/games/smashcity/img/upd-01-fleet.jpg" alt="M163 Vulcan 20mm, Bradley 25mm & D-500 Bulldozer" loading="lazy" /><span>M163 Vulcan 20mm, Bradley 25mm & D-500 Bulldozer</span></figure><figure class="wl-entry-photo"><img src="/games/smashcity/img/upd-02-abrams.jpg" alt="Upgraded M1A2 Abrams at North Base" loading="lazy" /><span>Upgraded M1A2 Abrams at North Base</span></figure><figure class="wl-entry-photo"><img src="/games/smashcity/img/upd-03-night-apache.jpg" alt="Night Apache 30mm — Stealth Gunship" loading="lazy" /><span>Night Apache 30mm — Stealth Gunship</span></figure></div>
           </article>
         
           <article class="wl-entry">
@@ -469,6 +485,7 @@
             <h3>SMASH CITY: Disaster Survival is Live on Roblox</h3>
             <p>Our first WreckLab Studios release is live — and our first showcase shorts are already rolling out on @wrecklabstudios.</p>
             <ul><li><strong>Heavy Arsenal Live:</strong> M1 Abrams tank, Apache attack heli with targeting cam, M2 Bradley 30mm + TOW missiles, Mini Nuke &amp; Tornado</li><li><strong>Full City Destruction:</strong> multi-story buildings, glass towers &amp; live combo counter — can you actually beat 1,000x?</li><li><strong>Direct Play Link:</strong> jump straight in anytime via wrecklab.dev/smashcity</li></ul>
+            
           </article>
         
         </div>
