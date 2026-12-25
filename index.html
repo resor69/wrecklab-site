@@ -4,9 +4,9 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>WreckLab Studios — Indie Games, Wicked Apps &amp; Chaos</title>
-  <meta name="description" content="Independent game &amp; software lab behind Smash City and Singularity. Physics-driven destruction games and 100% local Windows AI software." />
+  <meta name="description" content="Independent game &amp; software lab behind SMASH CITY: Disaster Survival and Singularity." />
   <meta property="og:title" content="WreckLab Studios" />
-  <meta property="og:description" content="Indie games, wicked apps &amp; physics-driven chaos. First up: Smash City." />
+  <meta property="og:description" content="Indie games, wicked apps &amp; physics-driven chaos. Play SMASH CITY on Roblox." />
   <meta property="og:image" content="https://wrecklab.dev/og-cover.png" />
   <meta property="og:url" content="https://wrecklab.dev" />
   <meta name="theme-color" content="#050810" />
@@ -29,9 +29,7 @@
     line-height: 1.5;
   }
   .wl-grid-bg {
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
+    position: absolute; inset: 0; pointer-events: none;
     background-image:
       linear-gradient(rgba(103, 232, 249, 0.04) 1px, transparent 1px),
       linear-gradient(90deg, rgba(103, 232, 249, 0.04) 1px, transparent 1px);
@@ -45,320 +43,244 @@
     opacity: 0.85;
   }
   .wl-nav {
-    position: relative;
-    z-index: 2;
-    max-width: 980px;
-    margin: 0 auto;
-    padding: 18px 24px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 16px;
+    position: relative; z-index: 2; max-width: 980px; margin: 0 auto;
+    padding: 18px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px;
     border-bottom: 1px solid rgba(148, 163, 184, 0.12);
   }
-  .wl-brand-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    text-decoration: none;
-    color: #FFFFFF;
-  }
+  .wl-brand-link { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: #FFFFFF; }
   .wl-nav-logo { width: 32px; height: 32px; display: block; }
   .wl-nav-logo svg { width: 100%; height: 100%; display: block; }
-  .wl-nav-name {
-    font-weight: 900;
-    font-size: 16px;
-    letter-spacing: 0.10em;
-  }
+  .wl-nav-name { font-weight: 900; font-size: 16px; letter-spacing: 0.10em; }
   .wl-nav-name span { color: #38BDF8; }
-  .wl-links {
-    display: flex;
-    align-items: center;
-    gap: 18px;
-    flex-wrap: wrap;
-  }
-  .wl-links a {
-    color: #94A3B8;
-    text-decoration: none;
-    font-size: 13px;
-    font-weight: 600;
-    transition: color 0.15s ease;
-  }
+  .wl-links { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+  .wl-links a { color: #94A3B8; text-decoration: none; font-size: 13px; font-weight: 600; transition: color 0.15s ease; }
   .wl-links a:hover { color: #FFFFFF; }
   .wl-nav-cta {
     color: #050810 !important;
     background: linear-gradient(90deg, #7DF9FF, #38BDF8);
-    padding: 6px 13px;
-    border-radius: 999px;
-    font-weight: 700 !important;
+    padding: 6px 13px; border-radius: 999px; font-weight: 700 !important;
   }
-  .wl-container {
-    position: relative;
-    z-index: 2;
-    max-width: 980px;
-    margin: 0 auto;
-    padding: 28px 24px 48px;
-  }
-  .wl-hero {
-    display: grid;
-    grid-template-columns: 1.25fr 0.9fr;
-    align-items: center;
-    gap: 24px;
-    padding: 22px 0 38px;
-  }
+  .wl-container { position: relative; z-index: 2; max-width: 980px; margin: 0 auto; padding: 28px 24px 48px; }
+  .wl-hero { display: grid; grid-template-columns: 1.25fr 0.9fr; align-items: center; gap: 24px; padding: 20px 0 34px; }
   .wl-eyebrow {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    font-family: Consolas, ui-monospace, monospace;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.14em;
-    color: #7DF9FF;
-    padding: 5px 11px;
-    border-radius: 999px;
-    border: 1px solid rgba(103, 232, 249, 0.28);
-    background: rgba(14, 165, 233, 0.10);
-    margin-bottom: 14px;
+    display: inline-flex; align-items: center; gap: 8px;
+    font-family: Consolas, ui-monospace, monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.14em;
+    color: #7DF9FF; padding: 5px 11px; border-radius: 999px;
+    border: 1px solid rgba(103, 232, 249, 0.28); background: rgba(14, 165, 233, 0.10); margin-bottom: 14px;
   }
-  .wl-dot {
-    width: 7px; height: 7px; border-radius: 50%;
-    background: #FFB703;
-    box-shadow: 0 0 10px #FF9E00;
-  }
-  .wl-h1 {
-    font-size: clamp(36px, 6vw, 56px);
-    font-weight: 900;
-    line-height: 0.95;
-    letter-spacing: 0.06em;
-    margin-bottom: 14px;
-  }
+  .wl-dot { width: 7px; height: 7px; border-radius: 50%; background: #FFB703; box-shadow: 0 0 10px #FF9E00; }
+  .wl-h1 { font-size: clamp(34px, 5.5vw, 54px); font-weight: 900; line-height: 0.96; letter-spacing: 0.05em; margin-bottom: 14px; }
   .wl-h1 span {
     background: linear-gradient(90deg, #7DF9FF 0%, #38BDF8 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
   }
-  .wl-h1 small {
-    display: inline-block;
-    font-size: 0.34em;
-    letter-spacing: 0.36em;
-    color: #FFB703;
-    margin-top: 6px;
-  }
-  .wl-lead {
-    font-size: 15px;
-    color: #CBD5E1;
-    max-width: 46ch;
-    margin-bottom: 22px;
-  }
-  .wl-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-  }
+  .wl-h1 small { display: inline-block; font-size: 0.34em; letter-spacing: 0.36em; color: #FFB703; margin-top: 6px; }
+  .wl-lead { font-size: 15px; color: #CBD5E1; max-width: 48ch; margin-bottom: 22px; }
+  .wl-actions { display: flex; flex-wrap: wrap; gap: 10px; }
   .wl-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 11px 18px;
-    border-radius: 10px;
-    font-size: 13.5px;
-    font-weight: 700;
-    text-decoration: none;
-    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    display: inline-flex; align-items: center; gap: 8px; padding: 11px 18px; border-radius: 10px;
+    font-size: 13.5px; font-weight: 700; text-decoration: none; transition: transform 0.15s ease;
   }
   .wl-btn:hover { transform: translateY(-1px); }
   .wl-btn-primary {
     background: linear-gradient(135deg, #FFB703 0%, #FF6B00 100%);
-    color: #080B12;
-    box-shadow: 0 8px 24px rgba(255, 107, 0, 0.32);
+    color: #080B12; box-shadow: 0 8px 24px rgba(255, 107, 0, 0.32);
   }
-  .wl-btn-ghost {
-    color: #E2E8F0;
-    background: rgba(15, 23, 42, 0.72);
-    border: 1px solid rgba(103, 232, 249, 0.32);
-  }
-  .wl-hero-art {
-    position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
+  .wl-btn-ghost { color: #E2E8F0; background: rgba(15, 23, 42, 0.72); border: 1px solid rgba(103, 232, 249, 0.32); }
+  .wl-hero-art { position: relative; display: flex; align-items: center; justify-content: center; }
   .wl-art-ring {
-    position: absolute;
-    width: 220px; height: 220px;
-    border-radius: 50%;
+    position: absolute; width: 220px; height: 220px; border-radius: 50%;
     background: radial-gradient(circle, rgba(255, 140, 0, 0.24) 0%, rgba(14, 165, 233, 0.14) 50%, transparent 72%);
     filter: blur(8px);
   }
-  .wl-art-logo {
-    position: relative;
-    width: 230px; height: 230px;
-    animation: wl-float 5.5s ease-in-out infinite;
-  }
+  .wl-art-logo { position: relative; width: 220px; height: 220px; animation: wl-float 5.5s ease-in-out infinite; }
   .wl-art-logo svg { width: 100%; height: 100%; display: block; }
-  @keyframes wl-float {
-    0%, 100% { transform: translateY(0px); }
-    50% { transform: translateY(-7px); }
-  }
+  @keyframes wl-float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
 
   .wl-section { margin-top: 34px; }
   .wl-sec-head { margin-bottom: 14px; }
-  .wl-sec-idx {
-    font-family: Consolas, ui-monospace, monospace;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.16em;
-    color: #38BDF8;
-  }
-  .wl-h2 {
-    font-size: 22px;
-    font-weight: 800;
-    margin-top: 3px;
-    letter-spacing: -0.01em;
-  }
-  .wl-cards-2 {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 14px;
-  }
+  .wl-sec-idx { font-family: Consolas, ui-monospace, monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.16em; color: #38BDF8; }
+  .wl-h2 { font-size: 22px; font-weight: 800; margin-top: 3px; letter-spacing: -0.01em; }
+
+  /* 1 game per row stack */
+  .wl-games-stack { display: flex; flex-direction: column; gap: 16px; }
   .wl-card {
-    background: rgba(13, 20, 36, 0.78);
+    background: rgba(13, 20, 36, 0.80);
     border: 1px solid rgba(148, 163, 184, 0.16);
-    border-radius: 14px;
-    padding: 18px;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
+    border-radius: 16px;
+    padding: 20px;
+    display: flex; flex-direction: column; gap: 10px;
   }
   .wl-card-featured {
-    border-color: rgba(255, 158, 0, 0.42);
+    border-color: rgba(255, 158, 0, 0.44);
     background:
       radial-gradient(circle at 95% 5%, rgba(255, 120, 0, 0.14) 0%, transparent 55%),
-      rgba(13, 20, 36, 0.86);
+      rgba(13, 20, 36, 0.88);
   }
-  .wl-card-wide {
-    display: flex;
-    flex-direction: row;
+  .wl-game-row {
+    display: grid;
+    grid-template-columns: 1.08fr 1fr;
+    gap: 20px;
     align-items: center;
-    justify-content: space-between;
-    gap: 18px;
-    flex-wrap: wrap;
-    border-color: rgba(56, 189, 248, 0.30);
+  }
+  .wl-game-body { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+  .wl-game-title-link {
+    color: #FFFFFF; text-decoration: none; display: inline;
+    transition: color 0.15s ease;
+  }
+  .wl-game-title-link:hover { color: #FFB703; }
+  .wl-game-title-link .wl-ext { font-size: 15px; color: #38BDF8; margin-left: 4px; }
+
+  /* Carousel */
+  .wl-carousel {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid rgba(103, 232, 249, 0.22);
+    background: #080D18;
+  }
+  .wl-track {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+  .wl-track::-webkit-scrollbar { display: none; }
+  .wl-slide {
+    position: relative;
+    flex: 0 0 100%;
+    height: var(--car-h, 230px);
+    scroll-snap-align: start;
+  }
+  .wl-slide img {
+    width: 100%; height: 100%; object-fit: cover; display: block;
+  }
+  .wl-cap {
+    position: absolute; left: 10px; bottom: 10px;
+    font-family: Consolas, ui-monospace, monospace;
+    font-size: 10.5px; color: #E2E8F0;
+    background: rgba(5, 8, 16, 0.72);
+    backdrop-filter: blur(4px);
+    padding: 3px 8px; border-radius: 6px;
+    border: 1px solid rgba(255,255,255,0.12);
+  }
+  .wl-car-btn {
+    position: absolute; top: 50%; transform: translateY(-50%);
+    width: 32px; height: 32px; border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.22);
+    background: rgba(5, 8, 16, 0.72); color: #FFFFFF;
+    font-size: 20px; line-height: 1; cursor: pointer;
+    display: grid; place-items: center; z-index: 3;
+  }
+  .wl-car-btn:hover { background: rgba(255, 140, 0, 0.85); color: #050810; }
+  .wl-car-prev { left: 8px; }
+  .wl-car-next { right: 8px; }
+  .wl-car-dots {
+    position: absolute; right: 10px; bottom: 12px;
+    display: flex; gap: 6px; z-index: 3;
+  }
+  .wl-dot-btn {
+    width: 8px; height: 8px; border-radius: 999px; border: none; cursor: pointer;
+    background: rgba(255,255,255,0.38); padding: 0; transition: all 0.15s ease;
+  }
+  .wl-dot-btn.is-active { width: 20px; background: #FFB703; }
+
+  .wl-placeholder-art {
+    height: 165px; border-radius: 12px;
+    border: 1px dashed rgba(103, 232, 249, 0.28);
+    background:
+      radial-gradient(circle at 50% 50%, rgba(14, 165, 233, 0.12) 0%, transparent 70%),
+      rgba(8, 13, 24, 0.75);
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+    font-family: Consolas, ui-monospace, monospace; color: #64748B; font-size: 12px;
+  }
+  .wl-placeholder-art strong { color: #38BDF8; letter-spacing: 0.14em; font-size: 13px; }
+
+  .wl-card-wide {
+    display: flex; flex-direction: row; align-items: center; justify-content: space-between;
+    gap: 18px; flex-wrap: wrap; border-color: rgba(56, 189, 248, 0.30);
   }
   .wl-card-wide > div:first-child { flex: 1 1 320px; display: flex; flex-direction: column; gap: 8px; }
   .wl-wide-side { display: flex; flex-direction: column; align-items: flex-end; gap: 10px; }
-  .wl-card-top {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
-  }
+  .wl-card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
   .wl-pill {
-    font-family: Consolas, ui-monospace, monospace;
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    padding: 3px 8px;
-    border-radius: 999px;
-    background: rgba(148, 163, 184, 0.14);
-    color: #CBD5E1;
+    font-family: Consolas, ui-monospace, monospace; font-size: 10px; font-weight: 700; letter-spacing: 0.08em;
+    padding: 3px 8px; border-radius: 999px; background: rgba(148, 163, 184, 0.14); color: #CBD5E1;
   }
   .wl-pill-hot { background: rgba(255, 140, 0, 0.20); color: #FFB703; }
   .wl-pill-cyan { background: rgba(14, 165, 233, 0.20); color: #7DF9FF; }
-  .wl-meta {
-    font-family: Consolas, ui-monospace, monospace;
-    font-size: 10.5px;
-    color: #64748B;
-    letter-spacing: 0.08em;
-  }
-  .wl-card h3 { font-size: 18px; font-weight: 800; color: #FFFFFF; }
+  .wl-meta { font-family: Consolas, ui-monospace, monospace; font-size: 10.5px; color: #64748B; letter-spacing: 0.08em; }
+  .wl-card h3 { font-size: 20px; font-weight: 800; color: #FFFFFF; line-height: 1.2; }
   .wl-card p { font-size: 13.5px; color: #94A3B8; line-height: 1.5; }
   .wl-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
   .wl-tags span {
-    font-size: 11px;
-    font-weight: 600;
-    color: #CBD5E1;
-    background: rgba(30, 41, 59, 0.85);
-    border: 1px solid rgba(148, 163, 184, 0.14);
-    padding: 3px 9px;
-    border-radius: 6px;
+    font-size: 11px; font-weight: 600; color: #CBD5E1;
+    background: rgba(30, 41, 59, 0.85); border: 1px solid rgba(148, 163, 184, 0.14);
+    padding: 3px 9px; border-radius: 6px;
   }
   .wl-card-foot {
-    margin-top: auto;
-    padding-top: 8px;
-    border-top: 1px solid rgba(148, 163, 184, 0.10);
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    font-size: 12px;
+    margin-top: 4px; padding-top: 10px; border-top: 1px solid rgba(148, 163, 184, 0.10);
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 12.5px;
   }
+  .wl-foot-links { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
   .wl-status { color: #FFB703; font-weight: 600; }
   .wl-live { color: #4ADE80; }
   .wl-muted { color: #64748B; }
-  .wl-link-btn {
-    color: #7DF9FF;
-    font-weight: 700;
-    text-decoration: none;
-  }
+  .wl-link-btn { color: #7DF9FF; font-weight: 700; text-decoration: none; }
   .wl-link-btn:hover { text-decoration: underline; }
+  .wl-link-hot { color: #FFB703; font-weight: 700; text-decoration: none; }
+  .wl-link-hot:hover { text-decoration: underline; }
 
-  .wl-socials {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
-    gap: 10px;
+  /* Game subpage Dev Diary */
+  .wl-game-hero { padding: 14px 0 24px; display: flex; flex-direction: column; gap: 16px; }
+  .wl-game-hero-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; }
+  .wl-stats-bar {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px;
   }
-  .wl-social {
-    display: flex;
-    align-items: center;
-    gap: 11px;
-    padding: 12px 13px;
-    border-radius: 12px;
-    background: rgba(13, 20, 36, 0.78);
+  .wl-stat {
+    background: rgba(13, 20, 36, 0.78); border: 1px solid rgba(148, 163, 184, 0.14);
+    border-radius: 12px; padding: 12px 14px;
+  }
+  .wl-stat small { display: block; font-family: Consolas, monospace; font-size: 10px; color: #64748B; letter-spacing: 0.1em; }
+  .wl-stat strong { display: block; font-size: 13px; color: #F8FAFC; margin-top: 2px; overflow-wrap: anywhere; }
+  .wl-diary { display: flex; flex-direction: column; gap: 14px; }
+  .wl-entry {
+    background: rgba(13, 20, 36, 0.84);
     border: 1px solid rgba(148, 163, 184, 0.16);
-    text-decoration: none;
-    color: #F8FAFC;
-    transition: border-color 0.15s ease, transform 0.15s ease;
+    border-left: 3px solid #38BDF8;
+    border-radius: 14px; padding: 18px 20px;
+    display: flex; flex-direction: column; gap: 10px;
+  }
+  .wl-entry:first-child { border-left-color: #FFB703; }
+  .wl-entry h3 { font-size: 18px; font-weight: 800; color: #FFFFFF; }
+  .wl-entry ul { margin-left: 18px; display: flex; flex-direction: column; gap: 5px; font-size: 13.5px; color: #CBD5E1; }
+
+  .wl-socials { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 10px; }
+  .wl-social {
+    display: flex; align-items: center; gap: 11px; padding: 12px 13px; border-radius: 12px;
+    background: rgba(13, 20, 36, 0.78); border: 1px solid rgba(148, 163, 184, 0.16);
+    text-decoration: none; color: #F8FAFC; transition: border-color 0.15s ease, transform 0.15s ease;
   }
   .wl-social:hover { border-color: rgba(103, 232, 249, 0.45); transform: translateY(-1px); }
   .wl-social strong { display: block; font-size: 13px; font-weight: 700; }
   .wl-social small { display: block; font-size: 11px; color: #94A3B8; font-family: Consolas, monospace; }
-  .wl-s-badge {
-    width: 34px; height: 34px; border-radius: 9px;
-    display: grid; place-items: center;
-    font-weight: 900; font-size: 12px; flex-shrink: 0;
-  }
+  .wl-s-badge { width: 34px; height: 34px; border-radius: 9px; display: grid; place-items: center; font-weight: 900; font-size: 12px; flex-shrink: 0; }
   .wl-s-tt { background: rgba(255, 0, 80, 0.18); color: #FF4D79; border: 1px solid rgba(255, 77, 121, 0.35); }
   .wl-s-yt { background: rgba(239, 68, 68, 0.18); color: #F87171; border: 1px solid rgba(248, 113, 113, 0.35); }
   .wl-s-ig { background: rgba(217, 70, 239, 0.18); color: #E879F9; border: 1px solid rgba(232, 121, 249, 0.35); }
   .wl-s-fb { background: rgba(59, 130, 246, 0.18); color: #60A5FA; border: 1px solid rgba(96, 165, 250, 0.35); }
   .wl-s-rb { background: rgba(255, 183, 3, 0.18); color: #FFB703; border: 1px solid rgba(255, 183, 3, 0.35); }
 
-  .wl-footer {
-    position: relative;
-    z-index: 2;
-    border-top: 1px solid rgba(148, 163, 184, 0.12);
-    padding: 18px 24px;
-    font-size: 12px;
-    color: #64748B;
-  }
-  .wl-footer-inner {
-    max-width: 980px;
-    margin: 0 auto;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 12px;
-    flex-wrap: wrap;
-  }
+  .wl-footer { position: relative; z-index: 2; border-top: 1px solid rgba(148, 163, 184, 0.12); padding: 18px 24px; font-size: 12px; color: #64748B; }
+  .wl-footer-inner { max-width: 980px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
   .wl-footer a { color: #7DF9FF; text-decoration: none; font-family: Consolas, monospace; }
 
-  @media (max-width: 640px) {
+  @media (max-width: 680px) {
     .wl-hero { grid-template-columns: 1fr; text-align: center; }
     .wl-lead { margin-left: auto; margin-right: auto; }
     .wl-actions { justify-content: center; }
-    .wl-art-logo { width: 180px; height: 180px; }
+    .wl-art-logo { width: 175px; height: 175px; }
+    .wl-game-row { grid-template-columns: 1fr; }
     .wl-wide-side { align-items: flex-start; }
   }
 
@@ -489,13 +411,9 @@
     </header>
 
     <main id="top" class="wl-container">
-      <!-- HERO -->
       <section class="wl-hero">
         <div class="wl-hero-copy">
-          <div class="wl-eyebrow">
-            <span class="wl-dot"></span>
-            INDEPENDENT GAME &amp; SOFTWARE LAB
-          </div>
+          <div class="wl-eyebrow"><span class="wl-dot"></span>INDEPENDENT GAME &amp; SOFTWARE LAB</div>
           <h1 class="wl-h1">WRECK<span>LAB</span><br/><small>STUDIOS</small></h1>
           <p class="wl-lead">
             Indie games, wicked apps &amp; physics-driven chaos.
@@ -503,10 +421,10 @@
           </p>
           <div class="wl-actions">
             <a class="wl-btn wl-btn-primary" href="https://www.roblox.com/games/90601801674748/SMASH-CITY-Disaster-Survival" target="_blank" rel="noopener" data-umami-event="play-smashcity-hero">
-              <span>▶</span> Play Smash City
+              <span>&#9654;</span> Play Smash City
             </a>
-            <a class="wl-btn wl-btn-ghost" href="#channels">
-              Follow @wrecklabstudios
+            <a class="wl-btn wl-btn-ghost" href="/games/smashcity/" data-umami-event="open-smashcity-diary-hero">
+              Dev Diary &amp; News
             </a>
           </div>
         </div>
@@ -621,54 +539,77 @@
         </div>
       </section>
 
-      <!-- GAMES -->
+      <!-- GAMES: 1 game per row with interactive screenshot gallery -->
       <section id="games" class="wl-section">
         <div class="wl-sec-head">
           <span class="wl-sec-idx">01 / GAMES</span>
           <h2 class="wl-h2">Built to break things</h2>
         </div>
 
-        <div class="wl-cards-2">
+        <div class="wl-games-stack">
           <article class="wl-card wl-card-featured">
-            <div class="wl-card-top">
-              <span class="wl-pill wl-pill-hot">PLAY NOW</span>
-              <span class="wl-meta">ROBLOX</span>
-            </div>
-            <h3>SMASH CITY: Disaster Survival</h3>
-            <p>
-              One city. Too many ways to wreck it. Drive bulldozers, plant dynamite,
-              unleash tornadoes — pick a street and see what's still standing.
-            </p>
-            <div class="wl-tags">
-              <span>Disaster Survival</span>
-              <span>Physics</span>
-              <span>Destruction</span>
-            </div>
-            <div class="wl-card-foot">
-              <span class="wl-status wl-live">● Live on Roblox</span>
-              <a class="wl-link-btn" href="https://www.roblox.com/games/90601801674748/SMASH-CITY-Disaster-Survival" target="_blank" rel="noopener" data-umami-event="play-smashcity-card">
-                Play on Roblox →
-              </a>
+            <div class="wl-game-row">
+              <div class="wl-game-body">
+                <div class="wl-card-top">
+                  <span class="wl-pill wl-pill-hot">PLAY NOW</span>
+                  <span class="wl-meta">ROBLOX</span>
+                </div>
+                <h3 style="font-size:19px;">
+                  <a class="wl-game-title-link" href="/games/smashcity/" data-umami-event="open-smashcity-page">SMASH CITY: Disaster Survival&#8239;<span class="wl-ext">&#8599;</span></a>
+                </h3>
+                <p>
+                  One city. Too many ways to wreck it. Drive tanks and bulldozers, launch Apache salvos,
+                  drop mini nukes or unleash tornadoes — pick a street and see what's still standing.
+                </p>
+                <div class="wl-tags">
+                  <span>Disaster Survival</span>
+                  <span>Physics</span>
+                  <span>Destruction</span>
+                </div>
+                <div class="wl-card-foot">
+                  <span class="wl-status wl-live">&#9679; Live on Roblox</span>
+                  <div class="wl-foot-links">
+                    <a class="wl-link-hot" href="/games/smashcity/" data-umami-event="open-smashcity-diary">Dev Diary &amp; News &rarr;</a>
+                    <a class="wl-link-btn" href="https://www.roblox.com/games/90601801674748/SMASH-CITY-Disaster-Survival" target="_blank" rel="noopener" data-umami-event="play-smashcity-card">Play &#8599;</a>
+                  </div>
+                </div>
+              </div>
+              
+      <div class="wl-carousel" data-carousel="home-smash" style="--car-h:220px">
+        <div class="wl-track"><div class="wl-slide"><img src="/games/smashcity/img/01-blast.jpg" alt="Downtown blast & bulldozer" loading="lazy" /><span class="wl-cap">Downtown blast & bulldozer</span></div><div class="wl-slide"><img src="/games/smashcity/img/02-city.jpg" alt="Destructible city blocks" loading="lazy" /><span class="wl-cap">Destructible city blocks</span></div><div class="wl-slide"><img src="/games/smashcity/img/03-vehicles.jpg" alt="Heavy demolition fleet" loading="lazy" /><span class="wl-cap">Heavy demolition fleet</span></div><div class="wl-slide"><img src="/games/smashcity/img/04-ruins.jpg" alt="Aftermath & rubble physics" loading="lazy" /><span class="wl-cap">Aftermath & rubble physics</span></div></div>
+        <button type="button" class="wl-car-btn wl-car-prev" aria-label="Previous screenshot">&#8249;</button>
+        <button type="button" class="wl-car-btn wl-car-next" aria-label="Next screenshot">&#8250;</button>
+        <div class="wl-car-dots"><button type="button" class="wl-dot-btn is-active" data-idx="0" aria-label="Slide 1"></button><button type="button" class="wl-dot-btn" data-idx="1" aria-label="Slide 2"></button><button type="button" class="wl-dot-btn" data-idx="2" aria-label="Slide 3"></button><button type="button" class="wl-dot-btn" data-idx="3" aria-label="Slide 4"></button></div>
+      </div>
+    
             </div>
           </article>
 
           <article class="wl-card">
-            <div class="wl-card-top">
-              <span class="wl-pill">PROTOTYPING</span>
-              <span class="wl-meta">PC / STEAM / INDIE</span>
-            </div>
-            <h3>Project 02</h3>
-            <p>
-              Next experimental title from WreckLab Studios.
-              More physics toys, bigger chain reactions, and standalone PC builds on the roadmap.
-            </p>
-            <div class="wl-tags">
-              <span>Indie</span>
-              <span>PC</span>
-              <span>Devlog</span>
-            </div>
-            <div class="wl-card-foot">
-              <span class="wl-status wl-muted">In early lab tests</span>
+            <div class="wl-game-row">
+              <div class="wl-game-body">
+                <div class="wl-card-top">
+                  <span class="wl-pill">PROTOTYPING</span>
+                  <span class="wl-meta">PC / STEAM / INDIE</span>
+                </div>
+                <h3>Project 02</h3>
+                <p>
+                  Next experimental title from WreckLab Studios.
+                  More physics toys, bigger chain reactions, and standalone PC builds on the roadmap.
+                </p>
+                <div class="wl-tags">
+                  <span>Indie</span>
+                  <span>PC</span>
+                  <span>Devlog</span>
+                </div>
+                <div class="wl-card-foot">
+                  <span class="wl-status wl-muted">In early lab tests</span>
+                </div>
+              </div>
+              <div class="wl-placeholder-art">
+                <strong>PROJECT // 02</strong>
+                <span>Concept screenshots coming soon</span>
+              </div>
             </div>
           </article>
         </div>
@@ -684,7 +625,7 @@
         <article class="wl-card wl-card-wide">
           <div>
             <div class="wl-card-top">
-              <span class="wl-pill wl-pill-cyan">WINDOWS • LOCAL AI</span>
+              <span class="wl-pill wl-pill-cyan">WINDOWS &bull; LOCAL AI</span>
               <span class="wl-meta">IN DEVELOPMENT</span>
             </div>
             <h3>Singularity</h3>
@@ -710,42 +651,26 @@
           <span class="wl-sec-idx">03 / CHANNELS</span>
           <h2 class="wl-h2">Follow @wrecklabstudios</h2>
         </div>
-
         <div class="wl-socials">
           <a class="wl-social" href="https://www.tiktok.com/@wrecklabstudios" target="_blank" rel="noopener" data-umami-event="social-tiktok">
             <span class="wl-s-badge wl-s-tt">TT</span>
-            <span>
-              <strong>TikTok</strong>
-              <small>@wrecklabstudios</small>
-            </span>
+            <span><strong>TikTok</strong><small>@wrecklabstudios</small></span>
           </a>
           <a class="wl-social" href="https://www.youtube.com/@wrecklabstudios" target="_blank" rel="noopener" data-umami-event="social-youtube">
             <span class="wl-s-badge wl-s-yt">YT</span>
-            <span>
-              <strong>YouTube Shorts</strong>
-              <small>@wrecklabstudios</small>
-            </span>
+            <span><strong>YouTube Shorts</strong><small>@wrecklabstudios</small></span>
           </a>
           <a class="wl-social" href="https://www.instagram.com/wrecklabstudios" target="_blank" rel="noopener" data-umami-event="social-instagram">
             <span class="wl-s-badge wl-s-ig">IG</span>
-            <span>
-              <strong>Instagram</strong>
-              <small>@wrecklabstudios</small>
-            </span>
+            <span><strong>Instagram</strong><small>@wrecklabstudios</small></span>
           </a>
           <a class="wl-social" href="https://www.facebook.com/wrecklabstudios" target="_blank" rel="noopener" data-umami-event="social-facebook">
             <span class="wl-s-badge wl-s-fb">FB</span>
-            <span>
-              <strong>Facebook</strong>
-              <small>@wrecklabstudios</small>
-            </span>
+            <span><strong>Facebook</strong><small>@wrecklabstudios</small></span>
           </a>
           <a class="wl-social" href="https://www.roblox.com/games/90601801674748/SMASH-CITY-Disaster-Survival" target="_blank" rel="noopener" data-umami-event="play-smashcity-social">
             <span class="wl-s-badge wl-s-rb">RB</span>
-            <span>
-              <strong>Play on Roblox</strong>
-              <small>SMASH CITY</small>
-            </span>
+            <span><strong>Play on Roblox</strong><small>SMASH CITY</small></span>
           </a>
         </div>
       </section>
@@ -758,6 +683,35 @@
       </div>
     </footer>
   </div>
+
+
+<script>
+(function() {
+  document.querySelectorAll('.wl-carousel').forEach(function(car) {
+    var track = car.querySelector('.wl-track');
+    var dots = Array.from(car.querySelectorAll('.wl-dot-btn'));
+    var prev = car.querySelector('.wl-car-prev');
+    var next = car.querySelector('.wl-car-next');
+    var idx = 0;
+    function go(n) {
+      idx = (n + dots.length) % dots.length;
+      track.scrollTo({ left: idx * track.clientWidth, behavior: 'smooth' });
+      dots.forEach(function(d, i) { d.classList.toggle('is-active', i === idx); });
+    }
+    prev.addEventListener('click', function(e) { e.preventDefault(); go(idx - 1); });
+    next.addEventListener('click', function(e) { e.preventDefault(); go(idx + 1); });
+    dots.forEach(function(d, i) { d.addEventListener('click', function(e) { e.preventDefault(); go(i); }); });
+    track.addEventListener('scroll', function() {
+      if (!track.clientWidth) return;
+      var cur = Math.round(track.scrollLeft / track.clientWidth);
+      if (cur !== idx && cur >= 0 && cur < dots.length) {
+        idx = cur;
+        dots.forEach(function(d, i) { d.classList.toggle('is-active', i === idx); });
+      }
+    }, { passive: true });
+  });
+})();
+</script>
 
 </body>
 </html>
