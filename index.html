@@ -254,6 +254,21 @@
   .wl-entry:first-child { border-left-color: #FFB703; }
   .wl-entry h3 { font-size: 18px; font-weight: 800; color: #FFFFFF; }
   .wl-entry ul { margin-left: 18px; display: flex; flex-direction: column; gap: 5px; font-size: 13.5px; color: #CBD5E1; }
+  .wl-entry-photos {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 6px;
+  }
+  .wl-entry-photo {
+    position: relative; border-radius: 10px; overflow: hidden;
+    border: 1px solid rgba(103, 232, 249, 0.22); background: #080D18;
+  }
+  .wl-entry-photo.is-wide { grid-column: 1 / -1; }
+  .wl-entry-photo img { width: 100%; height: auto; display: block; object-fit: cover; }
+  .wl-entry-photo span {
+    display: block; padding: 7px 10px; font-family: Consolas, ui-monospace, monospace;
+    font-size: 11px; color: #CBD5E1; background: rgba(8, 13, 24, 0.95);
+    border-top: 1px solid rgba(148, 163, 184, 0.12);
+  }
+  @media (max-width: 600px) { .wl-entry-photos { grid-template-columns: 1fr; } }
 
   .wl-socials { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 10px; }
   .wl-social {
@@ -656,9 +671,9 @@
             <span class="wl-s-badge wl-s-tt">TT</span>
             <span><strong>TikTok</strong><small>@wrecklabstudios</small></span>
           </a>
-          <a class="wl-social" href="https://www.youtube.com/@wrecklabstudios" target="_blank" rel="noopener" data-umami-event="social-youtube">
+          <a class="wl-social" href="https://www.youtube.com/@wrecklabdev" target="_blank" rel="noopener" data-umami-event="social-youtube">
             <span class="wl-s-badge wl-s-yt">YT</span>
-            <span><strong>YouTube Shorts</strong><small>@wrecklabstudios</small></span>
+            <span><strong>YouTube Shorts</strong><small>@wrecklabdev</small></span>
           </a>
           <a class="wl-social" href="https://www.instagram.com/wrecklabstudios" target="_blank" rel="noopener" data-umami-event="social-instagram">
             <span class="wl-s-badge wl-s-ig">IG</span>
