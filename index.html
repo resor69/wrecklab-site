@@ -210,6 +210,25 @@
   .wl-pill-hot { background: rgba(255, 140, 0, 0.20); color: #FFB703; }
   .wl-pill-live { background: rgba(34, 197, 94, 0.20); color: #4ADE80; }
   .wl-pill-cyan { background: rgba(14, 165, 233, 0.20); color: #7DF9FF; }
+  .wl-pill-red { background: rgba(239, 68, 68, 0.20); color: #F87171; }
+  .wl-grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .wl-tac-card {
+    background: rgba(13, 20, 36, 0.84);
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    border-radius: 14px; padding: 18px;
+    display: flex; flex-direction: column; gap: 8px;
+  }
+  .wl-tac-card h3 { font-size: 16.5px; font-weight: 800; color: #FFFFFF; line-height: 1.25; }
+  .wl-tac-card p { font-size: 13px; color: #94A3B8; line-height: 1.5; }
+  .wl-cta-banner {
+    background:
+      radial-gradient(circle at 85% 50%, rgba(255, 140, 0, 0.18) 0%, transparent 55%),
+      rgba(13, 20, 36, 0.90);
+    border: 1px solid rgba(255, 158, 0, 0.38);
+    border-radius: 16px; padding: 22px 24px;
+    display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap;
+  }
+  @media (max-width: 680px) { .wl-grid-2 { grid-template-columns: 1fr; } }
   .wl-meta { font-family: Consolas, ui-monospace, monospace; font-size: 10.5px; color: #64748B; letter-spacing: 0.08em; }
   .wl-card h3 { font-size: 20px; font-weight: 800; color: #FFFFFF; line-height: 1.2; }
   .wl-card p { font-size: 13.5px; color: #94A3B8; line-height: 1.5; }
@@ -602,32 +621,41 @@
             </div>
           </article>
 
-          <article class="wl-card">
+          <article class="wl-card" style="border-color:rgba(56,189,248,0.34);">
             <div class="wl-game-row">
               <div class="wl-game-body">
                 <div class="wl-card-top">
                   <span class="wl-pill wl-pill-cyan">IN DEVELOPMENT</span>
-                  <span class="wl-meta">ARMORED PROVING GROUND</span>
+                  <span class="wl-meta">ARMORED COMBINED ARMS</span>
                 </div>
-                <h3>Project Wreckfield</h3>
+                <h3 style="font-size:19px;">
+                  <a class="wl-game-title-link" href="/games/wreckfield/" data-umami-event="open-wreckfield-page">Project Wreckfield&#8239;<span class="wl-ext">&#8599;</span></a>
+                </h3>
                 <p>
-                  A dedicated armored proving-ground spinoff from WreckLab Studios.
-                  Heavy PBR military vehicles, tactical combat scenarios, WHOT thermal optics,
-                  and realistic multi-stage armor damage.
+                  No arcade HP bars. No hand-holding. Command PBR tanks, gunships &amp; heavy infantry
+                  across a massive valley — hold Defender Ridge against 4-wave sieges, ambush armored
+                  convoys, or storm the West Foundry.
                 </p>
                 <div class="wl-tags">
-                  <span>Armored Combat</span>
-                  <span>PBR Fleet</span>
-                  <span>Proving Ground</span>
+                  <span>Valley Warfare</span>
+                  <span>5-Stage Armor Damage</span>
+                  <span>WHOT FLIR</span>
                 </div>
                 <div class="wl-card-foot">
-                  <span class="wl-status wl-muted">In active lab tests</span>
+                  <span class="wl-status" style="color:#7DF9FF;">&#9679; In active lab tests</span>
+                  <div class="wl-foot-links">
+                    <a class="wl-link-btn" href="/games/wreckfield/" data-umami-event="open-wreckfield-briefing">Mission Briefing &amp; Gallery &rarr;</a>
+                  </div>
                 </div>
               </div>
-              <div class="wl-placeholder-art">
-                <strong>PROJECT // WRECKFIELD</strong>
-                <span>Proving ground footage coming soon</span>
-              </div>
+              
+      <div class="wl-carousel" data-carousel="home-wreckfield" style="--car-h:220px">
+        <div class="wl-track"><div class="wl-slide"><img src="/games/wreckfield/img/01-valley-foundry.jpg" alt="West Foundry Sector & Valley Approaches" loading="lazy" /><span class="wl-cap">West Foundry Sector & Valley Approaches</span></div><div class="wl-slide"><img src="/games/wreckfield/img/02-whot-thermal.jpg" alt="1PP WHOT Thermal Gunnery Sight (120mm)" loading="lazy" /><span class="wl-cap">1PP WHOT Thermal Gunnery Sight (120mm)</span></div><div class="wl-slide"><img src="/games/wreckfield/img/03-pbr-armor.jpg" alt="PBR M1A2 Abrams — 120mm HE / AP Rounds" loading="lazy" /><span class="wl-cap">PBR M1A2 Abrams — 120mm HE / AP Rounds</span></div><div class="wl-slide"><img src="/games/wreckfield/img/04-supercobra.jpg" alt="USMC AH-1W SuperCobra — Close Air Support" loading="lazy" /><span class="wl-cap">USMC AH-1W SuperCobra — Close Air Support</span></div></div>
+        <button type="button" class="wl-car-btn wl-car-prev" aria-label="Previous screenshot">&#8249;</button>
+        <button type="button" class="wl-car-btn wl-car-next" aria-label="Next screenshot">&#8250;</button>
+        <div class="wl-car-dots"><button type="button" class="wl-dot-btn is-active" data-idx="0" aria-label="Slide 1"></button><button type="button" class="wl-dot-btn" data-idx="1" aria-label="Slide 2"></button><button type="button" class="wl-dot-btn" data-idx="2" aria-label="Slide 3"></button><button type="button" class="wl-dot-btn" data-idx="3" aria-label="Slide 4"></button></div>
+      </div>
+    
             </div>
           </article>
         </div>

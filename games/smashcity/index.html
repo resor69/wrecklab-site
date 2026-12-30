@@ -209,6 +209,25 @@
   .wl-pill-hot { background: rgba(255, 140, 0, 0.20); color: #FFB703; }
   .wl-pill-live { background: rgba(34, 197, 94, 0.20); color: #4ADE80; }
   .wl-pill-cyan { background: rgba(14, 165, 233, 0.20); color: #7DF9FF; }
+  .wl-pill-red { background: rgba(239, 68, 68, 0.20); color: #F87171; }
+  .wl-grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .wl-tac-card {
+    background: rgba(13, 20, 36, 0.84);
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    border-radius: 14px; padding: 18px;
+    display: flex; flex-direction: column; gap: 8px;
+  }
+  .wl-tac-card h3 { font-size: 16.5px; font-weight: 800; color: #FFFFFF; line-height: 1.25; }
+  .wl-tac-card p { font-size: 13px; color: #94A3B8; line-height: 1.5; }
+  .wl-cta-banner {
+    background:
+      radial-gradient(circle at 85% 50%, rgba(255, 140, 0, 0.18) 0%, transparent 55%),
+      rgba(13, 20, 36, 0.90);
+    border: 1px solid rgba(255, 158, 0, 0.38);
+    border-radius: 16px; padding: 22px 24px;
+    display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap;
+  }
+  @media (max-width: 680px) { .wl-grid-2 { grid-template-columns: 1fr; } }
   .wl-meta { font-family: Consolas, ui-monospace, monospace; font-size: 10.5px; color: #64748B; letter-spacing: 0.08em; }
   .wl-card h3 { font-size: 20px; font-weight: 800; color: #FFFFFF; line-height: 1.2; }
   .wl-card p { font-size: 13.5px; color: #94A3B8; line-height: 1.5; }
