@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>WreckLab Studios — Indie Games, Wicked Apps &amp; Chaos</title>
-  <meta name="description" content="Independent game &amp; software lab behind SMASH CITY: Disaster Survival and Singularity." />
+  <title>WreckLab Studios — Smash City &amp; Wreckfield</title>
+  <meta name="description" content="Play Smash City on Roblox and explore Wreckfield, the upcoming armored combat game from WreckLab Studios." />
   <meta property="og:title" content="WreckLab Studios" />
-  <meta property="og:description" content="Indie games, wicked apps &amp; physics-driven chaos. Play SMASH CITY on Roblox." />
+  <meta property="og:description" content="Play Smash City on Roblox and get a first look at Wreckfield." />
   <meta property="og:image" content="https://wrecklab.dev/og-cover.png" />
   <meta property="og:url" content="https://wrecklab.dev" />
   <meta name="theme-color" content="#050810" />
@@ -15,322 +15,165 @@
   <script defer src="https://cloud.umami.is/script.js" data-website-id="82f321cd-2f19-4cbb-ad32-2f01125e7324"></script>
   <style>
     html, body { background: #050810; color: #F8FAFC; min-height: 100%; }
-    
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  .wl-page {
-    position: relative;
-    overflow: hidden;
-    background:
-      radial-gradient(ellipse 60% 40% at 75% 8%, rgba(14, 165, 233, 0.16) 0%, transparent 65%),
-      radial-gradient(ellipse 50% 35% at 22% 18%, rgba(255, 115, 0, 0.14) 0%, transparent 65%),
-      #050810;
-    color: #F8FAFC;
-    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-    line-height: 1.5;
-  }
-  .wl-grid-bg {
-    position: absolute; inset: 0; pointer-events: none;
-    background-image:
-      linear-gradient(rgba(103, 232, 249, 0.04) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(103, 232, 249, 0.04) 1px, transparent 1px);
-    background-size: 48px 48px;
-    mask-image: linear-gradient(180deg, black 0%, rgba(0,0,0,0.4) 55%, transparent 100%);
-    -webkit-mask-image: linear-gradient(180deg, black 0%, rgba(0,0,0,0.4) 55%, transparent 100%);
-  }
-  .wl-top-line {
-    height: 3px;
-    background: linear-gradient(90deg, transparent 5%, #0EA5E9 35%, #FF9E00 65%, transparent 95%);
-    opacity: 0.85;
-  }
-  .wl-nav {
-    position: relative; z-index: 2; max-width: 980px; margin: 0 auto;
-    padding: 18px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px;
-    border-bottom: 1px solid rgba(148, 163, 184, 0.12);
-  }
-  .wl-brand-link { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: #FFFFFF; }
-  .wl-nav-logo { width: 32px; height: 32px; display: block; }
-  .wl-nav-logo svg { width: 100%; height: 100%; display: block; }
-  .wl-nav-name { font-weight: 900; font-size: 16px; letter-spacing: 0.10em; }
-  .wl-nav-name span { color: #38BDF8; }
-  .wl-links { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
-  .wl-links a { color: #94A3B8; text-decoration: none; font-size: 13px; font-weight: 600; transition: color 0.15s ease; }
-  .wl-links a:hover { color: #FFFFFF; }
-  .wl-nav-cta {
-    color: #050810 !important;
-    background: linear-gradient(90deg, #7DF9FF, #38BDF8);
-    padding: 6px 13px; border-radius: 999px; font-weight: 700 !important;
-  }
-  .wl-container { position: relative; z-index: 2; max-width: 980px; margin: 0 auto; padding: 28px 24px 48px; }
-  .wl-hero { display: grid; grid-template-columns: 1.25fr 0.9fr; align-items: center; gap: 24px; padding: 20px 0 34px; }
-  .wl-eyebrow {
-    display: inline-flex; align-items: center; gap: 8px;
-    font-family: Consolas, ui-monospace, monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.14em;
-    color: #7DF9FF; padding: 5px 11px; border-radius: 999px;
-    border: 1px solid rgba(103, 232, 249, 0.28); background: rgba(14, 165, 233, 0.10); margin-bottom: 14px;
-  }
-  .wl-dot { width: 7px; height: 7px; border-radius: 50%; background: #FFB703; box-shadow: 0 0 10px #FF9E00; }
-  .wl-h1 { font-size: clamp(34px, 5.5vw, 54px); font-weight: 900; line-height: 0.96; letter-spacing: 0.05em; margin-bottom: 14px; }
-  .wl-h1 span {
-    background: linear-gradient(90deg, #7DF9FF 0%, #38BDF8 100%);
-    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-  }
-  .wl-h1 small { display: inline-block; font-size: 0.34em; letter-spacing: 0.36em; color: #FFB703; margin-top: 6px; }
-  .wl-lead { font-size: 15px; color: #CBD5E1; max-width: 48ch; margin-bottom: 22px; }
-  .wl-actions { display: flex; flex-wrap: wrap; gap: 10px; }
-  .wl-btn {
-    display: inline-flex; align-items: center; gap: 8px; padding: 11px 18px; border-radius: 10px;
-    font-size: 13.5px; font-weight: 700; text-decoration: none; transition: transform 0.15s ease;
-  }
-  .wl-btn:hover { transform: translateY(-1px); }
-  .wl-btn-primary {
-    background: linear-gradient(135deg, #FFB703 0%, #FF6B00 100%);
-    color: #080B12; box-shadow: 0 8px 24px rgba(255, 107, 0, 0.32);
-  }
-  .wl-btn-ghost { color: #E2E8F0; background: rgba(15, 23, 42, 0.72); border: 1px solid rgba(103, 232, 249, 0.32); }
-  .wl-hero-art { position: relative; display: flex; align-items: center; justify-content: center; }
-  .wl-art-ring {
-    position: absolute; width: 220px; height: 220px; border-radius: 50%;
-    background: radial-gradient(circle, rgba(255, 140, 0, 0.24) 0%, rgba(14, 165, 233, 0.14) 50%, transparent 72%);
-    filter: blur(8px);
-  }
-  .wl-art-logo { position: relative; width: 220px; height: 220px; animation: wl-float 5.5s ease-in-out infinite; }
-  .wl-art-logo svg { width: 100%; height: 100%; display: block; }
-  @keyframes wl-float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
+    body { margin: 0; }
+    /* Project gallery on the home page. Also embedded by the local preview. */
+.catalog {
+  --ink: #080d16;
+  --sky: #69d9ff;
+  --gold: #ffb629;
+  --edge: #273344;
+  color: #f7faff;
+  background: radial-gradient(ellipse at 70% 0%, #102035, transparent 56%), #060a11;
+  font: 16px/1.5 "Segoe UI", system-ui, sans-serif;
+  min-height: 100vh;
+  padding-inline: clamp(20px,4%,64px);
+}
+.catalog *, .catalog { box-sizing: border-box; }
+.catalog :where(h1,h2,p,form) { margin: 0; }
+.catalog a { color: inherit; text-decoration: none; }
+.catalog button { background: none; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; }
+.catalog :focus-visible { outline: 3px solid white; outline-offset: 3px; }
+.catalog :where(header,main,footer) { max-width: 1240px; margin: auto; }
+.catalog .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.catalog :where(header,footer,nav,.brand,.actions,.play,.details,.status,.gallery-controls,#channels a) {
+  display: flex; align-items: center;
+}
+.catalog header, .catalog footer { justify-content: space-between; gap: 12px; }
+.catalog header { min-height: 84px; }
+.catalog .brand { gap: 10px; font-size: 19px; font-weight: 900; letter-spacing: .08em; }
+.catalog .brand svg { width: 42px; height: 42px; }
+.catalog .brand b { color: var(--sky); font-weight: inherit; }
+.catalog nav { gap: 28px; color: #d3ddeb; font-weight: 600; font-size: 15px; }
+.catalog nav :is(a,button) { padding-block: 11px; }
+.catalog header nav a { border-radius: 24px; padding: 9px 22px; background: var(--sky); color: var(--ink); }
+.catalog header nav a:hover { background: #a4efff; }
+.catalog nav button:hover, .catalog #channels a:hover, .catalog .email { color: var(--sky); }
+.catalog main { display: grid; gap: 22px; }
+.catalog .project {
+  --accent: var(--gold);
+  --card: #0e1420;
+  position: relative; isolation: isolate; overflow: hidden; border-radius: 20px;
+  min-width: 0; background: var(--card); border: 1px solid #ffffff24;
+  container-type: inline-size;
+}
+.catalog .field { --accent: var(--sky); --card: #0c1624; }
+.catalog .wl-carousel {
+  position: absolute; inset: 0 0 0 auto; width: 68%; border: 0;
+  border-radius: 0; overflow: hidden; background: var(--card);
+}
+.catalog .wl-track {
+  display: flex; width: 100%; height: 100%; overflow-x: auto;
+  scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain;
+}
+.catalog .wl-track:focus-visible { outline-offset: -4px; }
+.catalog .wl-track::-webkit-scrollbar { display: none; }
+.catalog .wl-slide { flex: 0 0 100%; height: 100%; scroll-snap-align: start; }
+.catalog .wl-slide img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.catalog .wl-carousel::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(90deg, var(--card), transparent 38%),
+              linear-gradient(0deg,#02081270, transparent 22%);
+}
+.catalog .gallery-controls {
+  position: absolute; z-index: 1; bottom: 18px; right: 20px;
+  border: 1px solid #ffffff40; background: #080e19d9; border-radius: 32px;
+  font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums;
+}
+.catalog .gallery-controls button { border-radius: 50%; width: 42px; height: 42px; font: 26px/1 Arial,sans-serif; padding-bottom: 3px; }
+.catalog .gallery-controls button:hover { color: var(--accent); background: #ffffff19; }
+.catalog .info {
+  position: relative; pointer-events: none; padding: clamp(32px,4cqw,52px);
+  display: flex; flex-direction: column; align-items: flex-start; justify-content: center;
+  min-height: clamp(345px,34cqw,430px);
+}
+.catalog .info :is(a,button) { pointer-events: auto; }
+.catalog .status, .catalog footer h2 {
+  text-transform: uppercase; font: 700 12px/1.4 Consolas, monospace;
+  letter-spacing: .13em; color: #c9d4e4; gap: 9px;
+}
+.catalog .status::before {
+  content: ""; width: 8px; height: 8px; border-radius: 50%;
+  background: var(--sky); box-shadow: 0 0 12px #69d9ff88;
+}
+.catalog .smash .status::before { background: #53edac; box-shadow: 0 0 12px #53edac80; }
+.catalog .project h2 {
+  margin: 17px 0 14px; font: 900 clamp(42px,5.25cqw,68px)/1 "Arial Black","Segoe UI",system-ui,sans-serif;
+  text-transform: uppercase; letter-spacing: -.05em; transform: skewX(-7deg); text-shadow: 0 2px 8px #0005;
+}
+.catalog h2 span { color: var(--accent); }
+.catalog .info p { max-width: 34cqw; font-size: clamp(15px,1.58cqw,19px); color: #d1dce9; text-wrap: pretty; }
+.catalog .actions { margin-top: 28px; gap: clamp(14px,2.2cqw,32px); }
+.catalog .play {
+  background: linear-gradient(110deg,#ffcc43,#ffa51b); color: #080d16; font-weight: 750;
+  border-radius: 10px; padding: 0 clamp(16px,2.2cqw,28px); min-height: 52px;
+  justify-content: center; gap: 10px; box-shadow: 0 6px 24px #ffae001c;
+}
+.catalog a.play:hover { filter: brightness(1.12); }
+.catalog .play:disabled { background: #203047; color: #b7c5d6; box-shadow: none; cursor: not-allowed; }
+.catalog .details { min-height: 44px; gap: 8px; font-size: 15px; font-weight: 650; color: var(--sky); }
+.catalog .details:hover, .catalog .email:hover { text-decoration: underline; text-underline-offset: 4px; }
+.catalog footer { padding-block: 32px 38px; }
+.catalog footer h2 { color: #9cacc1; margin-bottom: 4px; }
+.catalog #channels { flex-wrap: wrap; gap: 4px 24px; }
+.catalog #channels a { gap: 7px; font-size: 14px; }
+.catalog #channels svg { width: 19px; height: 19px; fill: currentColor; }
+.catalog dialog {
+  width: min(420px,90%); padding: 28px; margin: auto; border: 1px solid var(--edge);
+  background: var(--ink); color: inherit; border-radius: 18px; text-align: center;
+}
+.catalog dialog::backdrop { background: #050910cf; backdrop-filter: blur(6px); }
+.catalog dialog button { width: 44px; height: 44px; position: absolute; right: 8px; top: 8px; font-size: 26px; }
+.catalog dialog svg { width: 110px; height: 110px; }
+.catalog dialog p { color: #c2ccdb; margin: 12px 0 20px; }
 
-  .wl-section { margin-top: 34px; }
-  .wl-sec-head { margin-bottom: 14px; }
-  .wl-sec-idx { font-family: Consolas, ui-monospace, monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.16em; color: #38BDF8; }
-  .wl-h2 { font-size: 22px; font-weight: 800; margin-top: 3px; letter-spacing: -0.01em; }
-
-  /* 1 game per row stack */
-  .wl-games-stack { display: flex; flex-direction: column; gap: 16px; }
-  .wl-card {
-    background: rgba(13, 20, 36, 0.80);
-    border: 1px solid rgba(148, 163, 184, 0.16);
-    border-radius: 16px;
-    padding: 20px;
-    display: flex; flex-direction: column; gap: 10px;
-  }
-  .wl-card-featured {
-    border-color: rgba(255, 158, 0, 0.44);
-    background:
-      radial-gradient(circle at 95% 5%, rgba(255, 120, 0, 0.14) 0%, transparent 55%),
-      rgba(13, 20, 36, 0.88);
-  }
-  .wl-game-row {
-    display: grid;
-    grid-template-columns: 1.08fr 1fr;
-    gap: 20px;
-    align-items: center;
-  }
-  .wl-game-body { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
-  .wl-game-title-link {
-    color: #FFFFFF; text-decoration: none; display: inline;
-    transition: color 0.15s ease;
-  }
-  .wl-game-title-link:hover { color: #FFB703; }
-  .wl-game-title-link .wl-ext { font-size: 15px; color: #38BDF8; margin-left: 4px; }
-
-  /* Carousel */
-  .wl-carousel {
-    position: relative;
-    border-radius: 12px;
-    overflow: hidden;
-    border: 1px solid rgba(103, 232, 249, 0.22);
-    background: #080D18;
-  }
-  .wl-track {
-    display: flex;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    scrollbar-width: none;
-  }
-  .wl-track::-webkit-scrollbar { display: none; }
-  .wl-slide {
-    position: relative;
-    flex: 0 0 100%;
-    height: var(--car-h, 230px);
-    scroll-snap-align: start;
-  }
-  .wl-slide img {
-    width: 100%; height: 100%; object-fit: cover; display: block;
-  }
-  .wl-cap {
-    position: absolute; left: 10px; bottom: 10px;
-    font-family: Consolas, ui-monospace, monospace;
-    font-size: 10.5px; color: #E2E8F0;
-    background: rgba(5, 8, 16, 0.72);
-    backdrop-filter: blur(4px);
-    padding: 3px 8px; border-radius: 6px;
-    border: 1px solid rgba(255,255,255,0.12);
-  }
-  .wl-car-btn {
-    position: absolute; top: 50%; transform: translateY(-50%);
-    width: 32px; height: 32px; border-radius: 50%;
-    border: 1px solid rgba(255,255,255,0.22);
-    background: rgba(5, 8, 16, 0.72); color: #FFFFFF;
-    font-size: 20px; line-height: 1; cursor: pointer;
-    display: grid; place-items: center; z-index: 3;
-  }
-  .wl-car-btn:hover { background: rgba(255, 140, 0, 0.85); color: #050810; }
-  .wl-car-prev { left: 8px; }
-  .wl-car-next { right: 8px; }
-  .wl-car-dots {
-    position: absolute; right: 10px; bottom: 12px;
-    display: flex; gap: 6px; z-index: 3;
-  }
-  .wl-dot-btn {
-    width: 8px; height: 8px; border-radius: 999px; border: none; cursor: pointer;
-    background: rgba(255,255,255,0.38); padding: 0; transition: all 0.15s ease;
-  }
-  .wl-dot-btn.is-active { width: 20px; background: #FFB703; }
-
-  .wl-placeholder-art {
-    height: 165px; border-radius: 12px;
-    border: 1px dashed rgba(103, 232, 249, 0.28);
-    background:
-      radial-gradient(circle at 50% 50%, rgba(14, 165, 233, 0.12) 0%, transparent 70%),
-      rgba(8, 13, 24, 0.75);
-    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
-    font-family: Consolas, ui-monospace, monospace; color: #64748B; font-size: 12px;
-  }
-  .wl-placeholder-art strong { color: #38BDF8; letter-spacing: 0.14em; font-size: 13px; }
-
-  .wl-card-wide {
-    display: flex; flex-direction: row; align-items: center; justify-content: space-between;
-    gap: 18px; flex-wrap: wrap; border-color: rgba(56, 189, 248, 0.30);
-  }
-  .wl-card-wide > div:first-child { flex: 1 1 320px; display: flex; flex-direction: column; gap: 8px; }
-  .wl-wide-side { display: flex; flex-direction: column; align-items: flex-end; gap: 10px; }
-  .wl-card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-  .wl-pill {
-    font-family: Consolas, ui-monospace, monospace; font-size: 10px; font-weight: 700; letter-spacing: 0.08em;
-    padding: 3px 8px; border-radius: 999px; background: rgba(148, 163, 184, 0.14); color: #CBD5E1;
-  }
-  .wl-pill-hot { background: rgba(255, 140, 0, 0.20); color: #FFB703; }
-  .wl-pill-live { background: rgba(34, 197, 94, 0.20); color: #4ADE80; }
-  .wl-pill-cyan { background: rgba(14, 165, 233, 0.20); color: #7DF9FF; }
-  .wl-pill-red { background: rgba(239, 68, 68, 0.20); color: #F87171; }
-  .wl-grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
-  .wl-tac-card {
-    background: rgba(13, 20, 36, 0.84);
-    border: 1px solid rgba(148, 163, 184, 0.16);
-    border-radius: 14px; padding: 18px;
-    display: flex; flex-direction: column; gap: 8px;
-  }
-  .wl-tac-card h3 { font-size: 16.5px; font-weight: 800; color: #FFFFFF; line-height: 1.25; }
-  .wl-tac-card p { font-size: 13px; color: #94A3B8; line-height: 1.5; }
-  .wl-cta-banner {
-    background:
-      radial-gradient(circle at 85% 50%, rgba(255, 140, 0, 0.18) 0%, transparent 55%),
-      rgba(13, 20, 36, 0.90);
-    border: 1px solid rgba(255, 158, 0, 0.38);
-    border-radius: 16px; padding: 22px 24px;
-    display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap;
-  }
-  @media (max-width: 680px) { .wl-grid-2 { grid-template-columns: 1fr; } }
-  .wl-meta { font-family: Consolas, ui-monospace, monospace; font-size: 10.5px; color: #64748B; letter-spacing: 0.08em; }
-  .wl-card h3 { font-size: 20px; font-weight: 800; color: #FFFFFF; line-height: 1.2; }
-  .wl-card p { font-size: 13.5px; color: #94A3B8; line-height: 1.5; }
-  .wl-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
-  .wl-tags span {
-    font-size: 11px; font-weight: 600; color: #CBD5E1;
-    background: rgba(30, 41, 59, 0.85); border: 1px solid rgba(148, 163, 184, 0.14);
-    padding: 3px 9px; border-radius: 6px;
-  }
-  .wl-card-foot {
-    margin-top: 4px; padding-top: 10px; border-top: 1px solid rgba(148, 163, 184, 0.10);
-    display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 12.5px;
-  }
-  .wl-foot-links { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
-  .wl-status { color: #FFB703; font-weight: 600; }
-  .wl-live { color: #4ADE80; }
-  .wl-muted { color: #64748B; }
-  .wl-link-btn { color: #7DF9FF; font-weight: 700; text-decoration: none; }
-  .wl-link-btn:hover { text-decoration: underline; }
-  .wl-link-hot { color: #FFB703; font-weight: 700; text-decoration: none; }
-  .wl-link-hot:hover { text-decoration: underline; }
-
-  /* Game subpage Dev Diary */
-  .wl-game-hero { padding: 14px 0 24px; display: flex; flex-direction: column; gap: 16px; }
-  .wl-game-hero-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; }
-  .wl-stats-bar {
-    display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px;
-  }
-  .wl-stat {
-    background: rgba(13, 20, 36, 0.78); border: 1px solid rgba(148, 163, 184, 0.14);
-    border-radius: 12px; padding: 12px 14px;
-  }
-  .wl-stat small { display: block; font-family: Consolas, monospace; font-size: 10px; color: #64748B; letter-spacing: 0.1em; }
-  .wl-stat strong { display: block; font-size: 13px; color: #F8FAFC; margin-top: 2px; overflow-wrap: anywhere; }
-  .wl-diary { display: flex; flex-direction: column; gap: 14px; }
-  .wl-entry {
-    background: rgba(13, 20, 36, 0.84);
-    border: 1px solid rgba(148, 163, 184, 0.16);
-    border-left: 3px solid #38BDF8;
-    border-radius: 14px; padding: 18px 20px;
-    display: flex; flex-direction: column; gap: 10px;
-  }
-  .wl-entry:first-child { border-left-color: #FFB703; }
-  .wl-entry .wl-meta { color: #94A3B8; font-size: 11.5px; font-weight: 600; }
-  .wl-entry h3 { font-size: 18px; font-weight: 800; color: #FFFFFF; }
-  .wl-entry ul { margin-left: 18px; display: flex; flex-direction: column; gap: 5px; font-size: 13.5px; color: #CBD5E1; }
-  .wl-entry-photos {
-    display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 6px;
-  }
-  .wl-entry-photo {
-    position: relative; border-radius: 10px; overflow: hidden;
-    border: 1px solid rgba(103, 232, 249, 0.22); background: #080D18;
-  }
-  .wl-entry-photo.is-wide { grid-column: 1 / -1; }
-  .wl-entry-photo img { width: 100%; height: auto; display: block; object-fit: cover; }
-  .wl-entry-photo span {
-    display: block; padding: 7px 10px; font-family: Consolas, ui-monospace, monospace;
-    font-size: 11px; color: #CBD5E1; background: rgba(8, 13, 24, 0.95);
-    border-top: 1px solid rgba(148, 163, 184, 0.12);
-  }
-  @media (max-width: 600px) { .wl-entry-photos { grid-template-columns: 1fr; } }
-
-  .wl-socials { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 10px; }
-  .wl-social {
-    display: flex; align-items: center; gap: 11px; padding: 12px 13px; border-radius: 12px;
-    background: rgba(13, 20, 36, 0.78); border: 1px solid rgba(148, 163, 184, 0.16);
-    text-decoration: none; color: #F8FAFC; transition: border-color 0.15s ease, transform 0.15s ease;
-  }
-  .wl-social:hover { border-color: rgba(103, 232, 249, 0.45); transform: translateY(-1px); }
-  .wl-social strong { display: block; font-size: 13px; font-weight: 700; }
-  .wl-social small { display: block; font-size: 11px; color: #94A3B8; font-family: Consolas, monospace; }
-  .wl-s-badge { width: 34px; height: 34px; border-radius: 9px; display: grid; place-items: center; font-weight: 900; font-size: 12px; flex-shrink: 0; }
-  .wl-s-tt { background: rgba(255, 0, 80, 0.18); color: #FF4D79; border: 1px solid rgba(255, 77, 121, 0.35); }
-  .wl-s-yt { background: rgba(239, 68, 68, 0.18); color: #F87171; border: 1px solid rgba(248, 113, 113, 0.35); }
-  .wl-s-ig { background: rgba(217, 70, 239, 0.18); color: #E879F9; border: 1px solid rgba(232, 121, 249, 0.35); }
-  .wl-s-fb { background: rgba(59, 130, 246, 0.18); color: #60A5FA; border: 1px solid rgba(96, 165, 250, 0.35); }
-  .wl-s-rb { background: rgba(255, 183, 3, 0.18); color: #FFB703; border: 1px solid rgba(255, 183, 3, 0.35); }
-
-  .wl-footer { position: relative; z-index: 2; border-top: 1px solid rgba(148, 163, 184, 0.12); padding: 18px 24px; font-size: 12px; color: #64748B; }
-  .wl-footer-inner { max-width: 980px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
-  .wl-footer a { color: #7DF9FF; text-decoration: none; font-family: Consolas, monospace; }
-
-  @media (max-width: 680px) {
-    .wl-hero { grid-template-columns: 1fr; text-align: center; }
-    .wl-lead { margin-left: auto; margin-right: auto; }
-    .wl-actions { justify-content: center; }
-    .wl-art-logo { width: 175px; height: 175px; }
-    .wl-game-row { grid-template-columns: 1fr; }
-    .wl-wide-side { align-items: flex-start; }
-  }
+@media (min-width: 761px) and (max-width: 1020px) {
+  .catalog .wl-carousel { width: 62%; }
+  .catalog .wl-carousel::after { background: linear-gradient(90deg,var(--card),transparent 42%); }
+  .catalog .info p { max-width: 37cqw; }
+  .catalog .actions { font-size: 14px; }
+  .catalog .details { font-size: 14px; }
+}
+@media (max-width: 760px) {
+  .catalog { padding-inline: 0; }
+  .catalog header { min-height: 64px; padding-inline: 4.5%; }
+  .catalog .brand { gap: 5px; font-size: clamp(14px,4.2vw,18px); }
+  .catalog .brand svg { width: 34px; height: 34px; }
+  .catalog header nav { gap: clamp(12px,4vw,25px); font-size: 14px; }
+  .catalog header nav a { padding: 8px 14px; }
+  .catalog main { gap: 0; }
+  .catalog .project { border: 0; border-radius: 0; }
+  .catalog .wl-carousel { position: relative; width: 100%; height: min(76cqw,370px); }
+  .catalog .wl-carousel::after { background: linear-gradient(0deg,var(--card),transparent 40%); }
+  .catalog .gallery-controls { right: 4%; bottom: 46px; }
+  .catalog .info { min-height: 0; padding: 0 5% 18px; margin-top: -60px; }
+  .catalog .status { text-shadow: 0 1px 5px black; }
+  .catalog .project h2 { font-size: min(12cqw,66px); margin: 13px 0; }
+  .catalog .info p { max-width: 40ch; font-size: 16px; }
+  .catalog .actions { margin-top: 20px; width: 100%; gap: 22px; }
+  .catalog .play { padding-inline: 26px; }
+  .catalog footer { padding: 26px 5%; align-items: flex-start; flex-direction: column; }
+  .catalog #channels { gap: 0 19px; }
+}
+@media (max-width: 484px) {
+  .catalog .actions { flex-direction: column; gap: 4px; }
+  .catalog .play { width: 100%; }
+  .catalog .info { padding-bottom: 10px; }
+  .catalog #channels { display: grid; grid-template-columns: 1fr 1fr; width: 100%; }
+}
+@media (max-width: 355px) {
+  .catalog header nav a { padding-inline: 10px; }
+  .catalog .info p { font-size: 14px; }
+  .catalog .brand { letter-spacing: .035em; }
+}
 
   </style>
 </head>
 <body>
 
-  <div class="wl-page">
-    <div class="wl-grid-bg" aria-hidden="true"></div>
-    <div class="wl-top-line" aria-hidden="true"></div>
-
-    <header class="wl-nav">
-      <a class="wl-brand-link" href="#top">
-        <span class="wl-nav-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <div class="catalog" id="top">
+    <header>
+      <a class="brand" href="#top" aria-label="WreckLab Studios home">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
   <defs>
     <radialGradient id="nav_bg" cx="52%" cy="46%" r="68%">
       <stop offset="0%" stop-color="#0E1A30"/>
@@ -435,38 +278,85 @@
   <polygon points="32.2,185.2 35.0,188.0 32.2,190.8 29.4,188.0" fill="#FFFBE0"/>
   <polygon points="66.5,194.4 69.3,197.2 66.5,200.0 63.7,197.2" fill="#7DF9FF"/>
   <polygon points="36.9,157.3 39.7,160.1 36.9,162.9 34.1,160.1" fill="#FFFBE0"/>
-</svg></span>
-        <span class="wl-nav-name">WRECK<span>LAB</span></span>
+</svg>
+        <span>WRECK<b>LAB</b></span>
       </a>
-      <nav class="wl-links">
-        <a href="#games">Games</a>
-        <a href="#apps">Apps</a>
-        <a href="#channels">Channels</a>
-        <a class="wl-nav-cta" href="mailto:hello@wrecklab.dev">Contact</a>
+      <nav aria-label="Studio">
+        <button type="button" aria-haspopup="dialog" aria-controls="about" onclick="document.getElementById('about').showModal()">About</button>
+        <a href="#contact">Contact</a>
       </nav>
     </header>
 
-    <main id="top" class="wl-container">
-      <section class="wl-hero">
-        <div class="wl-hero-copy">
-          <div class="wl-eyebrow"><span class="wl-dot"></span>INDEPENDENT GAME &amp; SOFTWARE LAB</div>
-          <h1 class="wl-h1">WRECK<span>LAB</span><br/><small>STUDIOS</small></h1>
-          <p class="wl-lead">
-            Indie games, wicked apps &amp; physics-driven chaos.
-            We build destructible worlds and sharp tools straight from the lab.
-          </p>
-          <div class="wl-actions">
-            <a class="wl-btn wl-btn-primary" href="https://www.roblox.com/games/90601801674748/SMASH-CITY-Disaster-Survival" target="_blank" rel="noopener" data-umami-event="play-smashcity-hero">
-              <span>&#9654;</span> Play Smash City
-            </a>
-            <a class="wl-btn wl-btn-ghost" href="/games/smashcity/" data-umami-event="open-smashcity-diary-hero">
-              Dev Diary &amp; News
-            </a>
+    <main id="games">
+      <h1 class="sr-only">Games by WreckLab Studios</h1>
+      <article class="project smash" aria-labelledby="smash-title">
+
+        <div class="wl-carousel" data-carousel="home-smash" role="group" aria-label="Project gallery">
+          <div class="wl-track" tabindex="0"><div class="wl-slide"><img src="/games/smashcity/img/upd-04-abrams-smash.jpg" alt="An Abrams breaks through a city block" fetchpriority="high" /></div><div class="wl-slide"><img src="/games/smashcity/img/upd-05-heavy-fleet.jpg" alt="Gunships and armored vehicles downtown" loading="lazy" /></div><div class="wl-slide"><img src="/games/smashcity/img/01-blast.jpg" alt="Downtown blast & bulldozer" loading="lazy" /></div><div class="wl-slide"><img src="/games/smashcity/img/02-city.jpg" alt="Destructible city blocks" loading="lazy" /></div><div class="wl-slide"><img src="/games/smashcity/img/03-vehicles.jpg" alt="Heavy demolition fleet" loading="lazy" /></div><div class="wl-slide"><img src="/games/smashcity/img/04-ruins.jpg" alt="Aftermath & rubble physics" loading="lazy" /></div></div>
+          <div class="gallery-controls">
+            <button type="button" class="wl-car-prev" aria-label="Previous image">&#8249;</button>
+            <span class="position" aria-live="polite">1 / 6</span>
+            <button type="button" class="wl-car-next" aria-label="Next image">&#8250;</button>
           </div>
         </div>
-        <div class="wl-hero-art" aria-hidden="true">
-          <div class="wl-art-ring"></div>
-          <div class="wl-art-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+
+        <div class="info">
+          <div class="status">Live now</div>
+          <h2 id="smash-title"><a href="/games/smashcity/" data-umami-event="open-smashcity-page">Smash <span>City</span></a></h2>
+          <p>Drive an Abrams. Fly an Apache.<br>See how much of the city you can level.</p>
+          <div class="actions">
+            <a class="play" href="https://www.roblox.com/games/90601801674748/SMASH-CITY-Disaster-Survival" target="_blank" rel="noopener" data-umami-event="play-smashcity-hero"><svg width="16" height="18" viewBox="0 0 16 18" aria-hidden="true"><path fill="currentColor" d="M1 2Q1 0 3 1L15 8Q16 9 15 10L3 17Q1 18 1 16Z"/></svg> Play on Roblox</a>
+            <a class="details" href="/games/smashcity/" data-umami-event="open-smashcity-diary-hero">Dev diary <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M1 8h13M8 2l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project field" aria-labelledby="field-title">
+
+        <div class="wl-carousel" data-carousel="home-wreckfield" role="group" aria-label="Project gallery">
+          <div class="wl-track" tabindex="0"><div class="wl-slide"><img src="/games/wreckfield/img/01-wreckfield-keyart.jpg" alt="Project Wreckfield — Valley Combined-Arms Warfare" loading="lazy" /></div><div class="wl-slide"><img src="/games/wreckfield/img/02-valley-foundry.jpg" alt="In-Game: West Foundry Sector & Valley Approaches" loading="lazy" /></div><div class="wl-slide"><img src="/games/wreckfield/img/03-whot-thermal.jpg" alt="In-Game: White-Hot Thermal Gunnery Sight" loading="lazy" /></div><div class="wl-slide"><img src="/games/wreckfield/img/04-pbr-armor.jpg" alt="In-Game: M1A2 Abrams 120mm HE / AP" loading="lazy" /></div></div>
+          <div class="gallery-controls">
+            <button type="button" class="wl-car-prev" aria-label="Previous image">&#8249;</button>
+            <span class="position" aria-live="polite">1 / 4</span>
+            <button type="button" class="wl-car-next" aria-label="Next image">&#8250;</button>
+          </div>
+        </div>
+
+        <div class="info">
+          <div class="status" id="release">Coming soon</div>
+          <h2 id="field-title"><a href="/games/wreckfield/" data-umami-event="open-wreckfield-page">Wreck<span>field</span></a></h2>
+          <p>Hold the ridge with your squad. Ambush armored convoys in the valley below.</p>
+          <div class="actions">
+            <button type="button" class="play" disabled aria-describedby="release"><svg width="16" height="18" viewBox="0 0 16 18" aria-hidden="true"><path fill="currentColor" d="M1 2Q1 0 3 1L15 8Q16 9 15 10L3 17Q1 18 1 16Z"/></svg> Play on Roblox</button>
+            <a class="details" href="/games/wreckfield/" data-umami-event="open-wreckfield-briefing">Game details <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M1 8h13M8 2l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <footer id="contact">
+      <div>
+        <h2>Contact</h2>
+        <a class="email" href="mailto:hello@wrecklab.dev" data-umami-event="contact-email">hello@wrecklab.dev</a>
+      </div>
+      <nav id="channels" aria-label="WreckLab channels">
+        <a href="https://www.youtube.com/@wrecklabdev" target="_blank" rel="noopener" data-umami-event="social-youtube">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4.5" width="22" height="15" rx="4"/><path fill="#080d16" d="M10 8v8l6-4z"/></svg>YouTube
+        </a>
+        <a href="https://www.instagram.com/wrecklabstudios" target="_blank" rel="noopener" data-umami-event="social-instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.6"/><circle cx="12" cy="12" r="4.4"/></g><circle cx="18" cy="6.5" r="1.25"/></svg>Instagram
+        </a>
+        <a href="https://www.tiktok.com/@wrecklabstudios" target="_blank" rel="noopener" data-umami-event="social-tiktok">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2h3.5c.3 3.2 2.4 5 5 5.2v3.6a9 9 0 0 1-5-1.6v6.2A6.7 6.7 0 1 1 10 8.7v3.7a3 3 0 1 0 3 3z"/></svg>TikTok
+        </a>
+        <a href="https://www.roblox.com/games/90601801674748/SMASH-CITY-Disaster-Survival" target="_blank" rel="noopener" data-umami-event="play-smashcity-social" aria-label="Smash City on Roblox">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" transform="rotate(14 12 12)" d="M2.5 2.5h19v19h-19zM9 9v6h6V9z"/></svg>Roblox
+        </a>
+      </nav>
+    </footer>
+    <dialog id="about" aria-labelledby="about-title">
+      <form method="dialog"><button aria-label="Close" autofocus>&times;</button></form>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
   <defs>
     <radialGradient id="ta_bg" cx="52%" cy="46%" r="68%">
       <stop offset="0%" stop-color="#0E1A30"/>
@@ -571,159 +461,11 @@
   <polygon points="32.2,185.2 35.0,188.0 32.2,190.8 29.4,188.0" fill="#FFFBE0"/>
   <polygon points="66.5,194.4 69.3,197.2 66.5,200.0 63.7,197.2" fill="#7DF9FF"/>
   <polygon points="36.9,157.3 39.7,160.1 36.9,162.9 34.1,160.1" fill="#FFFBE0"/>
-</svg></div>
-        </div>
-      </section>
-
-      <!-- GAMES: 1 game per row with interactive screenshot gallery -->
-      <section id="games" class="wl-section">
-        <div class="wl-sec-head">
-          <span class="wl-sec-idx">01 / GAMES</span>
-          <h2 class="wl-h2">Built to break things</h2>
-        </div>
-
-        <div class="wl-games-stack">
-          <article class="wl-card wl-card-featured">
-            <div class="wl-game-row">
-              <div class="wl-game-body">
-                <div class="wl-card-top">
-                  <span class="wl-pill wl-pill-hot">PLAY NOW</span>
-                  <span class="wl-meta">ROBLOX</span>
-                </div>
-                <h3 style="font-size:19px;">
-                  <a class="wl-game-title-link" href="/games/smashcity/" data-umami-event="open-smashcity-page">SMASH CITY: Disaster Survival&#8239;<span class="wl-ext">&#8599;</span></a>
-                </h3>
-                <p>
-                  One city. Too many ways to wreck it. Drive tanks and bulldozers, launch Apache salvos,
-                  drop mini nukes or unleash tornadoes — pick a street and see what's still standing.
-                </p>
-                <div class="wl-tags">
-                  <span>Disaster Survival</span>
-                  <span>Physics</span>
-                  <span>Destruction</span>
-                </div>
-                <div class="wl-card-foot">
-                  <span class="wl-status wl-live">&#9679; Live on Roblox</span>
-                  <div class="wl-foot-links">
-                    <a class="wl-link-hot" href="/games/smashcity/" data-umami-event="open-smashcity-diary">Dev Diary &amp; News &rarr;</a>
-                    <a class="wl-link-btn" href="https://www.roblox.com/games/90601801674748/SMASH-CITY-Disaster-Survival" target="_blank" rel="noopener" data-umami-event="play-smashcity-card">Play &#8599;</a>
-                  </div>
-                </div>
-              </div>
-              
-      <div class="wl-carousel" data-carousel="home-smash" style="--car-h:220px">
-        <div class="wl-track"><div class="wl-slide"><img src="/games/smashcity/img/01-blast.jpg" alt="Downtown blast & bulldozer" loading="lazy" /><span class="wl-cap">Downtown blast & bulldozer</span></div><div class="wl-slide"><img src="/games/smashcity/img/02-city.jpg" alt="Destructible city blocks" loading="lazy" /><span class="wl-cap">Destructible city blocks</span></div><div class="wl-slide"><img src="/games/smashcity/img/03-vehicles.jpg" alt="Heavy demolition fleet" loading="lazy" /><span class="wl-cap">Heavy demolition fleet</span></div><div class="wl-slide"><img src="/games/smashcity/img/04-ruins.jpg" alt="Aftermath & rubble physics" loading="lazy" /><span class="wl-cap">Aftermath & rubble physics</span></div></div>
-        <button type="button" class="wl-car-btn wl-car-prev" aria-label="Previous screenshot">&#8249;</button>
-        <button type="button" class="wl-car-btn wl-car-next" aria-label="Next screenshot">&#8250;</button>
-        <div class="wl-car-dots"><button type="button" class="wl-dot-btn is-active" data-idx="0" aria-label="Slide 1"></button><button type="button" class="wl-dot-btn" data-idx="1" aria-label="Slide 2"></button><button type="button" class="wl-dot-btn" data-idx="2" aria-label="Slide 3"></button><button type="button" class="wl-dot-btn" data-idx="3" aria-label="Slide 4"></button></div>
-      </div>
-    
-            </div>
-          </article>
-
-          <article class="wl-card" style="border-color:rgba(56,189,248,0.34);">
-            <div class="wl-game-row">
-              <div class="wl-game-body">
-                <div class="wl-card-top">
-                  <span class="wl-pill wl-pill-cyan">IN DEVELOPMENT</span>
-                  <span class="wl-meta">ARMORED COMBINED ARMS</span>
-                </div>
-                <h3 style="font-size:19px;">
-                  <a class="wl-game-title-link" href="/games/wreckfield/" data-umami-event="open-wreckfield-page">Project Wreckfield&#8239;<span class="wl-ext">&#8599;</span></a>
-                </h3>
-                <p>
-                  No arcade HP bars. No hand-holding. Command PBR tanks, gunships &amp; heavy infantry
-                  across a massive valley — hold Defender Ridge against 4-wave sieges, ambush armored
-                  convoys, or storm the West Foundry.
-                </p>
-                <div class="wl-tags">
-                  <span>Valley Warfare</span>
-                  <span>5-Stage Armor Damage</span>
-                  <span>WHOT FLIR</span>
-                </div>
-                <div class="wl-card-foot">
-                  <span class="wl-status" style="color:#7DF9FF;">&#9679; In active lab tests</span>
-                  <div class="wl-foot-links">
-                    <a class="wl-link-btn" href="/games/wreckfield/" data-umami-event="open-wreckfield-briefing">Mission Briefing &amp; Gallery &rarr;</a>
-                  </div>
-                </div>
-              </div>
-              
-      <div class="wl-carousel" data-carousel="home-wreckfield" style="--car-h:220px">
-        <div class="wl-track"><div class="wl-slide"><img src="/games/wreckfield/img/01-wreckfield-keyart.jpg" alt="Project Wreckfield — Valley Combined-Arms Warfare" loading="lazy" /><span class="wl-cap">Project Wreckfield — Valley Combined-Arms Warfare</span></div><div class="wl-slide"><img src="/games/wreckfield/img/02-valley-foundry.jpg" alt="In-Game: West Foundry Sector & Valley Approaches" loading="lazy" /><span class="wl-cap">In-Game: West Foundry Sector & Valley Approaches</span></div><div class="wl-slide"><img src="/games/wreckfield/img/03-whot-thermal.jpg" alt="In-Game: White-Hot Thermal Gunnery Sight" loading="lazy" /><span class="wl-cap">In-Game: White-Hot Thermal Gunnery Sight</span></div><div class="wl-slide"><img src="/games/wreckfield/img/04-pbr-armor.jpg" alt="In-Game: M1A2 Abrams 120mm HE / AP" loading="lazy" /><span class="wl-cap">In-Game: M1A2 Abrams 120mm HE / AP</span></div></div>
-        <button type="button" class="wl-car-btn wl-car-prev" aria-label="Previous screenshot">&#8249;</button>
-        <button type="button" class="wl-car-btn wl-car-next" aria-label="Next screenshot">&#8250;</button>
-        <div class="wl-car-dots"><button type="button" class="wl-dot-btn is-active" data-idx="0" aria-label="Slide 1"></button><button type="button" class="wl-dot-btn" data-idx="1" aria-label="Slide 2"></button><button type="button" class="wl-dot-btn" data-idx="2" aria-label="Slide 3"></button><button type="button" class="wl-dot-btn" data-idx="3" aria-label="Slide 4"></button></div>
-      </div>
-    
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <!-- APPS -->
-      <section id="apps" class="wl-section">
-        <div class="wl-sec-head">
-          <span class="wl-sec-idx">02 / WICKED APPS</span>
-          <h2 class="wl-h2">Tools outside the sandbox</h2>
-        </div>
-
-        <article class="wl-card wl-card-wide">
-          <div>
-            <div class="wl-card-top">
-              <span class="wl-pill wl-pill-cyan">WINDOWS &bull; LOCAL AI</span>
-              <span class="wl-meta">IN DEVELOPMENT</span>
-            </div>
-            <h3>Singularity</h3>
-            <p>
-              A next-gen desktop AI companion for Windows — running 100% locally on your own
-              local models. Instant context, zero cloud lock-in, complete privacy on your hardware.
-            </p>
-          </div>
-          <div class="wl-wide-side">
-            <div class="wl-tags">
-              <span>Windows</span>
-              <span>Local Models</span>
-              <span>100% Offline</span>
-            </div>
-            <span class="wl-status wl-muted">In active lab testing</span>
-          </div>
-        </article>
-      </section>
-
-      <!-- CHANNELS -->
-      <section id="channels" class="wl-section">
-        <div class="wl-sec-head">
-          <span class="wl-sec-idx">03 / CHANNELS</span>
-          <h2 class="wl-h2">Follow @wrecklabstudios</h2>
-        </div>
-        <div class="wl-socials">
-          <a class="wl-social" href="https://www.tiktok.com/@wrecklabstudios" target="_blank" rel="noopener" data-umami-event="social-tiktok">
-            <span class="wl-s-badge wl-s-tt">TT</span>
-            <span><strong>TikTok</strong><small>@wrecklabstudios</small></span>
-          </a>
-          <a class="wl-social" href="https://www.youtube.com/@wrecklabdev" target="_blank" rel="noopener" data-umami-event="social-youtube">
-            <span class="wl-s-badge wl-s-yt">YT</span>
-            <span><strong>YouTube Shorts</strong><small>@wrecklabdev</small></span>
-          </a>
-          <a class="wl-social" href="https://www.instagram.com/wrecklabstudios" target="_blank" rel="noopener" data-umami-event="social-instagram">
-            <span class="wl-s-badge wl-s-ig">IG</span>
-            <span><strong>Instagram</strong><small>@wrecklabstudios</small></span>
-          </a>
-          <a class="wl-social" href="https://www.roblox.com/games/90601801674748/SMASH-CITY-Disaster-Survival" target="_blank" rel="noopener" data-umami-event="play-smashcity-social">
-            <span class="wl-s-badge wl-s-rb">RB</span>
-            <span><strong>Play on Roblox</strong><small>SMASH CITY</small></span>
-          </a>
-        </div>
-      </section>
-    </main>
-
-    <footer class="wl-footer">
-      <div class="wl-footer-inner">
-        <span>&copy; 2026 WreckLab Studios</span>
-        <a href="mailto:hello@wrecklab.dev">hello@wrecklab.dev</a>
-      </div>
-    </footer>
+</svg>
+      <h2 id="about-title">WreckLab Studios</h2>
+      <p>We’re an independent game and software studio. We build destructible worlds on Roblox and the tools behind them.</p>
+      <a class="email" href="mailto:hello@wrecklab.dev">hello@wrecklab.dev</a>
+    </dialog>
   </div>
 
 
@@ -734,22 +476,32 @@
     var dots = Array.from(car.querySelectorAll('.wl-dot-btn'));
     var prev = car.querySelector('.wl-car-prev');
     var next = car.querySelector('.wl-car-next');
+    var count = track.children.length;
+    var position = car.querySelector('.position');
     var idx = 0;
+    var target = 0;
     function go(n) {
-      idx = (n + dots.length) % dots.length;
-      track.scrollTo({ left: idx * track.clientWidth, behavior: 'smooth' });
-      dots.forEach(function(d, i) { d.classList.toggle('is-active', i === idx); });
+      target = (n + count) % count;
+      track.scrollTo({ left: target * track.clientWidth,
+        behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
     }
-    prev.addEventListener('click', function(e) { e.preventDefault(); go(idx - 1); });
-    next.addEventListener('click', function(e) { e.preventDefault(); go(idx + 1); });
-    dots.forEach(function(d, i) { d.addEventListener('click', function(e) { e.preventDefault(); go(i); }); });
+    prev.addEventListener('click', function() { go(target - 1); });
+    next.addEventListener('click', function() { go(target + 1); });
+    dots.forEach(function(d, i) { d.addEventListener('click', function() { go(i); }); });
+    track.addEventListener('keydown', function(e) {
+      if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+      e.preventDefault();
+      go(target + (e.key === 'ArrowLeft' ? -1 : 1));
+    });
     track.addEventListener('scroll', function() {
       if (!track.clientWidth) return;
       var cur = Math.round(track.scrollLeft / track.clientWidth);
-      if (cur !== idx && cur >= 0 && cur < dots.length) {
+      if (cur !== idx && cur >= 0 && cur < count) {
         idx = cur;
+        if (position) position.textContent = (idx + 1) + ' / ' + count;
         dots.forEach(function(d, i) { d.classList.toggle('is-active', i === idx); });
       }
+      if (Math.abs(track.scrollLeft - idx * track.clientWidth) < 1) target = idx;
     }, { passive: true });
   });
 })();
